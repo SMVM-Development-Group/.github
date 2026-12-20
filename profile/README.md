@@ -1,36 +1,31 @@
 <div align="center">
-
-# SMVM Development Group
-
-**Development Team for *Isles of Wealth***
-
-<sub>Germany · Games · Desktop Applications · Native Tooling</sub>
-
-<p>
-  <a href="https://github.com/orgs/SMVM-Development-Group/repositories"><img src="https://img.shields.io/badge/Organization-SMVM%20Dev%20Group-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-  <a href="https://github.com/orgs/SMVM-Development-Group/people"><img src="https://img.shields.io/badge/Team-3%20Developers-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Team" /></a>
-  <img src="https://img.shields.io/badge/Location-Germany-111827?style=for-the-badge" alt="Germany" />
-</p>
-
+  <img src="https://raw.githubusercontent.com/SMVM-Development-Group/.github/main/assets/banner.svg" alt="SMVM Development Group" width="100%" />
 </div>
+
+<br />
+
+<div align="center">
+  <a href="https://smvm-development-group.github.io/"><img src="https://img.shields.io/badge/Website-Live-C83E2B?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website" /></a>
+  <a href="https://github.com/orgs/SMVM-Development-Group/repositories"><img src="https://img.shields.io/badge/Repositories-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+  <a href="https://github.com/orgs/SMVM-Development-Group/people"><img src="https://img.shields.io/badge/Team-3%20Developers-111827?style=for-the-badge&logo=github&logoColor=white" alt="Team" /></a>
+</div>
+
+<p align="center">
+  Independent software, games, and native tooling from Germany — development team for <i>Isles of Wealth</i>.
+</p>
 
 ---
 
-## About Us
+## Active Public Repositories
 
-We are **SMVM Development Group** — a small development team from Germany collaborating on games, Windows desktop software, and native C++ / Rust projects.
+| Repository | Description | Stack | Build |
+| :--- | :--- | :---: | :---: |
+| **[TaskManger-](https://github.com/SMVM-Development-Group/TaskManger-)** | **TaskManager++** — Windows system monitor (WPF / .NET 8) with CPU, RAM & GPU tracking + AI analysis | C# · WPF | [![Build](https://github.com/SMVM-Development-Group/TaskManger-/actions/workflows/build.yml/badge.svg)](https://github.com/SMVM-Development-Group/TaskManger-/actions/workflows/build.yml) |
+| **[OwOEsp](https://github.com/SMVM-Development-Group/OwOEsp)** | CS2 ESP, live radar, injector & ImGui preview suite | C++ | — |
+| **[2D-Wirschaft](https://github.com/SMVM-Development-Group/2D-Wirschaft)** | Unity 2D economy game project | C# · Unity | — |
+| **[Space-](https://github.com/SMVM-Development-Group/Space-)** | SMVM C# project | C# | — |
 
-## Public Repositories
-
-| Repository | Description | Stack |
-| :--- | :--- | :---: |
-| **[TaskManger-](https://github.com/SMVM-Development-Group/TaskManger-)** | **TaskManager++** — Windows desktop system monitor (WPF / .NET 8) with CPU, RAM & GPU tracking plus AI analysis | C# · WPF |
-| **[OwOEsp](https://github.com/SMVM-Development-Group/OwOEsp)** | CS2 ESP, live radar, injector & ImGui preview suite | C++ |
-| **[2D-Wirschaft](https://github.com/SMVM-Development-Group/2D-Wirschaft)** | Unity 2D economy game project | C# · Unity |
-| **[Space-](https://github.com/SMVM-Development-Group/Space-)** | SMVM C# project | C# |
-| **[CheaterStrike](https://github.com/SMVM-Development-Group/CheaterStrike)** | Initial repository stub | — |
-
-> Alongside our public repositories, we also maintain internal/private projects (including active **Rust** development in `BetterNodes`).
+<sub>Internal / private projects include active <b>Rust</b> development in <code>BetterNodes</code>. Archived stubs: <code>BetterNode</code>, <code>CheaterStrike</code>.</sub>
 
 ## Tech Stack
 
@@ -54,5 +49,5 @@ We are **SMVM Development Group** — a small development team from Germany coll
 ---
 
 <div align="center">
-  <sub>© SMVM Development Group · Built with care in Germany</sub>
+  <sub><a href="https://smvm-development-group.github.io/">smvm-development-group.github.io</a> · © 2026 SMVM Development Group</sub>
 </div>
